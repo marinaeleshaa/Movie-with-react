@@ -1,69 +1,46 @@
-# React + TypeScript + Vite
+# Movie Collection - A Single-Page Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+The Movie Collection is a single-page application (SPA) built with React, TypeScript, Vite, and Axios. It provides a user-friendly interface to manage a personal movie collection. The application supports CRUD operations against a local JSON backend, ensuring data safety with TypeScript types.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Key Features
 
-## Expanding the ESLint configuration
+- **Browse Movies:** Users can view a list of movies in their collection.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **Add, Update, and Delete Movies:** Users can easily add new movies, update existing ones, and delete movies from their collection.
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **State Management:** The application uses a simple context-based approach to manage state, providing a clear and intuitive user experience.
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+- **Type Safety:** TypeScript types are used throughout the application, ensuring data safety and preventing potential runtime errors.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Technology Stack
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+The Movie Collection is built with the following technologies:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- **React:** A JavaScript library for building user interfaces.
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **TypeScript:** A strongly typed superset of JavaScript that adds static type-checking to the language.
+
+- **Vite:** A fast development server and build tool optimized for modern JavaScript frameworks.
+
+- **Axios:** A promise-based HTTP client for the browser and Node.js.
+
+- **ESLint:** A pluggable linting utility for JavaScript and TypeScript.
+
+## Prerequisites
+
+Before running the Movie Collection, make sure you have the following:
+
+- **Node.js:** Version 16 or higher is recommended. You can download it from [nodejs.org](https://nodejs.org/).
+
+- **npm or Yarn:** A package manager for JavaScript. You can choose either npm or Yarn, but make sure you have one installed.
+
+## Quick Start
+
+To get started with the Movie Collection, follow these steps:
+
+1. **Install Dependencies:** Navigate to the project root directory and run the following command to install the project dependencies:
+
+   ```sh
+   npm install
